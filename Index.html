@@ -1,0 +1,217 @@
+# Book
+My New site for book
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr. Horror: I'm Not Human - Cap. 1</title>
+    <style>
+        /* --- CONFIGURAÇÕES GERAIS --- */
+        :root {
+            --bg-color: #121212; /* Fundo quase preto */
+            --text-color: #e0e0e0; /* Texto cinza claro para conforto visual */
+            --accent-color: #8b0000; /* Vermelho sangue escuro para detalhes */
+            --paper-color: #1e1e1e; /* Fundo da área de leitura */
+            --font-body: 'Georgia', 'Times New Roman', serif;
+            --font-title: 'Arial Black', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: var(--font-body);
+            line-height: 1.8; /* Espaçamento bom para leitura */
+            margin: 0;
+            padding: 0;
+        }
+
+        /* --- CABEÇALHO --- */
+        header {
+            background-color: #000;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 3px solid var(--accent-color);
+        }
+
+        h1 {
+            font-family: var(--font-title);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 1.5rem;
+            margin: 0;
+            color: #fff;
+        }
+
+        .subtitle {
+            font-size: 0.9rem;
+            color: var(--accent-color);
+            font-weight: bold;
+        }
+
+        /* --- ÁREA DE LEITURA --- */
+        .book-container {
+            max-width: 800px; /* Largura ideal para não cansar o olho */
+            margin: 40px auto;
+            background-color: var(--paper-color);
+            padding: 60px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.8);
+            border-radius: 4px;
+        }
+
+        .chapter-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .chapter-number {
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: #888;
+        }
+
+        .chapter-title {
+            font-family: var(--font-title);
+            font-size: 2.5rem;
+            margin-top: 10px;
+            color: #fff;
+        }
+
+        /* --- TEXTO DA HISTÓRIA --- */
+        .story-text p {
+            margin-bottom: 1.5em;
+            font-size: 1.1rem;
+            text-align: justify;
+        }
+
+        .story-text em {
+            color: #bbb; /* Itálico um pouco mais apagado */
+        }
+
+        /* Letra capitular (primeira letra grande) */
+        .drop-cap::first-letter {
+            float: left;
+            font-size: 3.5rem;
+            line-height: 0.8;
+            padding-right: 10px;
+            padding-top: 4px;
+            font-family: var(--font-title);
+            color: var(--accent-color);
+        }
+
+        /* --- RODAPÉ E NAVEGAÇÃO --- */
+        .nav-buttons {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #333;
+        }
+
+        .btn {
+            background-color: var(--bg-color);
+            color: #fff;
+            padding: 10px 20px;
+            text-decoration: none;
+            border: 1px solid #333;
+            transition: all 0.3s ease;
+            font-family: sans-serif;
+            font-size: 0.9rem;
+        }
+
+        .btn:hover {
+            background-color: var(--accent-color);
+            border-color: var(--accent-color);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.8rem;
+            color: #555;
+        }
+
+        /* --- RESPONSIVIDADE (Celular) --- */
+        @media (max-width: 600px) {
+            .book-container {
+                padding: 20px;
+                margin: 0;
+            }
+            .chapter-title {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mr. Horror: I'm Not Human</h1>
+        <div class="subtitle">PART 1 (HATE)</div>
+    </header>
+
+    <div class="book-container">
+        <div class="chapter-header">
+            <div class="chapter-number">Capítulo 1</div>
+            <h2 class="chapter-title">A Janela</h2>
+        </div>
+
+        <div class="story-text">
+            <p class="drop-cap">Outubro em Caelum, Maine, tinha um cheiro particular. Era o cheiro de promessas cumpridas e de um fim inevitável. Cheirava a folhas de carvalho molhadas apodrecendo docemente no asfalto das ruas silenciosas, a fumaça das chaminés começando seu trabalho anual contra o frio rastejante do norte, e se você respirasse fundo perto do rio Penobscot que cortava a cidade, podia sentir o cheiro de água fria e pedras de rio.</p>
+            
+            <p>Era um cheiro caseiro. Para a maioria, pelo menos.</p>
+
+            <p>O ano era 2009. A grande recessão que estrangulava o resto do país parecia apenas uma notícia distante na TV a cabo, algo que acontecia com outras pessoas em outras cidades. Caelum não era rica, longe disso, mas era estável. A fábrica de papel ainda operava, com seus três turnos pontuais, e as lojas da Main Street, embora algumas tivessem uma camada extra de poeira em suas vitrines, permaneciam abertas.</p>
+
+            <p>A vida tinha um ritmo, uma melodia simples e previsível. Uma canção de ninar.</p>
+
+            <p>No bairro conhecido como Night Stars, as casas eram quase todas iguais. Modelos coloniais ou ranchos de dois andares com gramados bem cuidados. Era o tipo de lugar onde o maior crime do ano era o roubo de um anão de jardim.</p>
+
+            <p>Na Maple Drive, 112, uma colonial de dois andares com venezianas azuis desbotadas, a canção de ninar havia parado há muito tempo. Em seu lugar, reinava um silêncio denso e pesado, um silêncio que tinha dentes.</p>
+
+            <p>Sarah Blackwell sentiu esse silêncio assim que abriu os olhos às 6:15 da manhã. Ele era um companheiro constante, mais presente do que o próprio marido dormindo ao lado dela. O som do ronco suave de Tom era uma interrupção bem-vinda, a prova de que nem tudo em sua vida tinha ficado mudo.</p>
+
+            <p>A rotina era uma âncora. Sarah se agarrava a ela com a força de um náufrago. Na cozinha, o cheiro de café velho da noite anterior pairava no ar. Enquanto o café passava, seus olhos percorreram a parede ao lado da geladeira. Era um mural de felicidade congelada no tempo. Fotos. Bebê Luke nos braços de Tom. Luke aos dois anos. Luke aos três, em cima de um pônei. E então as fotos paravam.</p>
+
+            <p>Não havia fotos de Luke aos quatro, cinco, seis, sete ou oito anos. O espaço na parede era tão vazio e rígido quanto o silêncio no andar de cima.</p>
+
+            <p>O problema — se é que se podia chamar de "o problema" — tinha começado sutilmente. Aos quatro anos, Luke simplesmente... parou. Primeiro, as frases completas. Depois, as palavras caíram. "Mamãe", "Papai", "água". Desapareceram uma por uma, como estrelas se apagando ao amanhecer. E então, o resto dele seguiu. Ele recuou para dentro de si mesmo, para uma fortaleza impenetrável onde ninguém, absolutamente ninguém, era bem-vindo.</p>
+
+            <p>O diagnóstico oficial: "catatonia profunda de etiologia desconhecida". Agora, aos nove anos, Luke Blackwell era um fantasma em sua própria casa.</p>
+
+            <p>Sarah subiu as escadas com a bandeja. O quarto de Luke era espartano. E lá estava ele. Luke estava sentado no chão, de costas para a porta, em frente à grande janela que dava para o quintal dos fundos. Ele vestia seu pijama azul de sempre. Ele estava perfeitamente imóvel. Não era a imobilidade de uma criança focada em um jogo; era a imobilidade de uma pedra.</p>
+
+            <p>O foco de Luke estava em seu próprio reflexo no vidro frio da manhã. A luz fraca do amanhecer transformava o painel de vidro em um espelho escuro, e nele, um menino de nove anos encarava a si mesmo com uma intensidade que causava arrepios na espinha de Sarah.</p>
+
+            <p>— Bom dia, meu amor — disse Sarah. Nenhuma resposta. Era como falar com uma parede.</p>
+
+            <p>Por um instante, seus olhos se encontraram no reflexo. Os olhos dele, tão azuis profundos que pareciam quase negros, não piscaram. Eles não a viram. Eles só viam a imagem de si mesmos, presos no vidro.</p>
+
+            <p>— O Dr. Finch vem esta tarde — disse ela para as costas dele. — Ele é um médico novo. Dizem que é muito bom.</p>
+
+            <p>Tom Blackwell sonhava que estava pescando no Lago Sebago, até que a realidade da Maple Drive, 112, o puxou de volta. Dr. Finch. O novo especialista. Cada um deles vinha com uma nova onda de esperança que inevitavelmente quebrava contra a rocha do silêncio de Luke.</p>
+
+            <p>Antes de sair para o trabalho, Tom foi ver Luke. — Ei, campeão — disse Tom. A palavra soou oca. O reflexo do menino de cabelos cor de mel o encarou de volta do vidro, seus olhos duas lascas de gelo azul. Não havia reconhecimento. Não havia nada. Por um segundo aterrorizante, Tom teve a impressão de que o menino no reflexo era a entidade real, e seu filho, o corpo sentado no chão, era apenas uma casca vazia.</p>
+
+            <p>Em Caelum, as pessoas evitavam os Blackwells não por maldade, mas por desconforto. A condição de Luke era uma anomalia. Era um lembrete de que, mesmo no lugar mais seguro, as coisas podiam dar terrivelmente errado.</p>
+
+            <p>O Dr. Alistair Finch dirigia seu sedã Volvo pela estrada para Caelum com um sentimento de superioridade profissional. Ele era um homem de ciência. O caso de Luke Blackwell era intrigante. Catatonia infantil, provavelmente induzida por um...</p>
+            
+            <p style="text-align: center; margin-top: 40px; color: #888;">***</p>
+        </div>
+
+        <div class="nav-buttons">
+            <a href="#" class="btn">← Voltar</a>
+            <a href="#" class="btn">Próximo Capítulo →</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Mr. Horror Project. Todos os direitos reservados.</p>
+        <p>História original.</p>
+    </footer>
+
+</body>
+</html>
+
